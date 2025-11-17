@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first webpage</title>
+</head>
+<style>
+    body{
+        height: 100vh;
+        width: 100vw;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        animation: bg 10s linear infinite;
+    }
+    .container{
+        font-size: 75px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        text-align: center;
+        margin: 15%;
+        color: white;
+        border-radius: 5%;
+        padding: 2%;
+        animation: color 15s linear infinite;
+     
+    }
+    @keyframes bg{
+
+        0%{background-image: url(images/img1\ \(2\).jpg);}
+        25%{background-image: url(images/wallhaven-43x126.png);}
+        50%{background-image: url(images/wallhaven-4ggwpe.jpg);}
+        75%{background-image: url(images/img1.png);}
+        100%{background-image: url(images/img1\ \(1\).jpg);}
+    }
+    @keyframes color{
+        0%{background-color: rgb(243, 6, 164);}
+        75%{background-color: rgb(6, 119, 6);}
+        100%{background-color: rgb(5, 1, 252);}
+    }
+    /* .container .pro img{
+        border-radius: 30%;
+        height: 30%;
+        width: 15%;
+        
+    } */
+</style>
+<body>
+    <div class="container">
+        
+        <p>Hi, Welcome to my profile, I am <strong>NGONG NOEL KEBUH.</strong>
+        A Level  <strong>Software Engineering Student</strong>At Yaounde International Business School(YIBS).
+        I'am passionate about technology, programming,and building innovative solutions through software.
+        </p>
+    </div>
+</body>
+</html>
